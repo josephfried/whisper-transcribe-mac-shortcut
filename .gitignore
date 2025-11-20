@@ -1,0 +1,16 @@
+.DS_Store
+
+# transcripts and audio files
+*.txt
+*.m4a
+*.mp3
+*.wav
+*.mov
+*.flac
+*.log
+*.aac
+*.ogg
+
+# python / other cruft
+__pycache__/
+
